@@ -1,0 +1,13 @@
+# Rust build artifacts
+/target/
+rust/target/
+
+# Local runtime & study caches
+/.heretic-cache/
+/checkpoints/
+/config.toml
+
+# Editor & OS metadata
+/.vscode/
+/.idea/
+.DS_Store
